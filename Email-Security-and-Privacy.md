@@ -23,3 +23,12 @@ End-to-end email encryption requires both sender and recipient to have a pair of
  3. Bob receives the encrypted message on his device and decrypts it using his private key.
 
 With real end-to-end encryption, also called “client-side encryption” or “zero access”,  all encryption and decryption happen on the users’ devices. End-to-end encryption thus prevents any intermediary from reading user data and guarantees the confidentiality of the data much more than SSL/TLS or STARTTLS.
+
+----
+
+> StackPosts:
+
+ * [Java - Email Signing](https://stackoverflow.com/q/24738657/5081877)
+ * [Adding Security Provider multiple times in Java application](https://stackoverflow.com/a/45198599/5081877)
+
+> [Third-Party Products](https://javaee.github.io/javamail/ThirdPartyProducts)
