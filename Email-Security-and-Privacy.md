@@ -1,0 +1,25 @@
+<img src="https://blog.mailfence.com/wp-content/uploads/2018/02/cropped-mf_social_cover-1.jpg" width="700" height="200">
+
+#### [Digital signatures](https://blog.mailfence.com/how-do-digital-signatures-work/) and [end-to-end email encryption](https://blog.mailfence.com/end-to-end-email-encryption/)
+
+> [Electronic Signature](https://en.wikipedia.org/wiki/Electronic_signature)
+
+<img title="digital signature/ Signature verification " src="https://blog.mailfence.com/wp-content/uploads/2017/03/800px-Digital_Signature_diagram.png" alt="digital signature" width="800" height="600">
+
+A digital signature only requires the sender (the signer) to have cryptographic keys (a private key and a public key). The sender signs the message locally on his/her device (using sender’s private key). Furthermore, the receiver verifies it on his device by using sender’s public key. The process works as follows:
+
+ 1. Alice (sender) generates a key pair and shares her public key with Bob (a one-time pre-requisite).
+ 2. Alice signs the message using her private key in her device and sends the message to Bob.
+ 3. Bob receives the signed message on his device and verifies the signature using Alice’s public key.
+
+> [Pretty Good Privacy](https://en.wikipedia.org/wiki/Pretty_Good_Privacy) end-to-end email encryption
+
+<img alt="" src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/PGP_diagram.svg/500px-PGP_diagram.svg.png" decoding="async" width="600" height="521">
+
+End-to-end email encryption requires both sender and recipient to have a pair of cryptographic keys. There is one private key and one public key. The sender encrypts the message locally on his device using the recipient’s public key. The receiver decrypts it on his device using his private key. The process works as follows:
+
+ 1. Alice (sender) and Bob (recipient) both generate their key pairs and share their public keys with each other. They keep their private key ‘private’ as the name suggests. You only need to generate your keys once when creating an encrypted email account.
+ 2. Alice encrypts the message using Bob’s public key in her device and sends it to Bob.
+ 3. Bob receives the encrypted message on his device and decrypts it using his private key.
+
+With real end-to-end encryption, also called “client-side encryption” or “zero access”,  all encryption and decryption happen on the users’ devices. End-to-end encryption thus prevents any intermediary from reading user data and guarantees the confidentiality of the data much more than SSL/TLS or STARTTLS.
