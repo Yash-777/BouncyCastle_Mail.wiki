@@ -1,3 +1,11 @@
+#### [Java Mail API](https://github.com/Yash-777/LearnJava/wiki/Java-Mail-API)
+
+The JavaMail API provides a platform-independent and protocol-independent framework for sending and receiving mails. The JavaMail API is available as an optional package for use with the Java SE platform and is also included in the Java EE platform. By using JavaMail API we can send, receive, delete, manage the emails.
+
+Following are some of the protocols supported in JavaMail API:
+
+> **SMTP, POP**, IMAP, MIME, NNTP
+
 <img src="https://blog.mailfence.com/wp-content/uploads/2018/02/cropped-mf_social_cover-1.jpg" width="700" height="200">
 
 #### [Digital signatures](https://blog.mailfence.com/how-do-digital-signatures-work/) and [end-to-end email encryption](https://blog.mailfence.com/end-to-end-email-encryption/)
