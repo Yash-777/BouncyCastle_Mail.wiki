@@ -6,6 +6,32 @@ Following are some of the protocols supported in JavaMail API:
 
 > **SMTP, POP**, IMAP, MIME, NNTP
 
+This release supports the following Internet standard mail protocols:
+
+ * IMAP - a message Store protocol, for reading messages from a server
+ * POP3 - a message Store protocol, for reading messages from a server
+ * SMTP - a message Transport protocol, for sending messages to a server
+
+The following table lists the names of the supported protocols (as used
+in the [JavaMail API](https://www.oracle.com/technetwork/java/javamail145readme-1562609.html)) and their capabilities:
+
+| Protocol<br />Name |  Store or<br />Transport? | Uses SSL? | Supports<br />STARTTLS? |
+| :--: | :-- | :-- | :-- |
+| imap | Store | No | Yes |
+| imaps | Store | Yes | N/A |
+| pop3 | Store | No | Yes |
+| pop3s | Store | Yes | N/A |
+| smtp | Transport | No | Yes |
+| smtps | Transport | Yes | N/A |
+
+Prerequisites to Send EMail:
+
+To send an e-mail using your Java Application is simple enough but to start with you should have JavaMail API(mail-1.4.7.jar) and Java Activation Framework (JAF - `activation-1.1.1.jar`) installed on your machine.
+
+> Note: If you are using JDK 1.6.0_10 or later then no need to worry about JAF, Which is included and available on `javax.activation` package. We suggest you use version 1.1.1 of JAF as if you use JDK version lesthan JDK 1.6.0_10.
+
+---
+
 <img src="https://blog.mailfence.com/wp-content/uploads/2018/02/cropped-mf_social_cover-1.jpg" width="700" height="200">
 
 #### [Digital signatures](https://blog.mailfence.com/how-do-digital-signatures-work/) and [end-to-end email encryption](https://blog.mailfence.com/end-to-end-email-encryption/)
