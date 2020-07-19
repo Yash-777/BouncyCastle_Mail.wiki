@@ -10,3 +10,8 @@
 | Signed | Encrypted |
 | :-- | :-- |
 | ![](https://www.opencodez.com/wp-content/uploads/2017/11/Encrypted-Email-Mail-Signing.png) | ![](https://www.opencodez.com/wp-content/uploads/2017/11/Encrypted-Email-Permission.png) |
+
+ * [The Best Free Ways to Send Encrypted Email and Secure Messages](https://www.howtogeek.com/135638/the-best-free-ways-to-send-encrypted-email-and-secure-messages/)
+ * [Github - Mailvelope Browser extensio](https://github.com/mailvelope/mailvelope)
+
+![](https://www.howtogeek.com/wp-content/uploads/2013/01/xmailvelope.png.pagespeed.gp+jp+jw+pj+ws+js+rj+rp+rw+ri+cp+md.ic.MzPXQQmgZS.png)
