@@ -1,3 +1,24 @@
+#### Links
+ 
+
+ * [stackoverflow: Reading encrypted email](https://stackoverflow.com/questions/11079848/reading-encrypted-email)
+ * [`stackoverflow:` How to verify signature & decrypt a ; Encrypted & Signed content](https://stackoverflow.com/a/45038810/5081877)
+ * [stackoverflow: Malformed content exception while trying to get the signature from a certificate](https://stackoverflow.com/q/35866590/5081877)
+ * [`stackoverflow:` Using Java Mail to verify an email with signature from Outlook 2013](https://stackoverflow.com/a/57722857/5081877)
+ * [stackoverflow: How to read text inside body of mail using javax.mail](https://stackoverflow.com/q/11240368/5081877)
+ 
+```
+https://www.technologybytes.net/archive/1
+https://www.researchgate.net/figure/Simplified-scheme-of-a-blockchain-transaction_fig2_334361184
+https://blog.mailfence.com/how-do-digital-signatures-work/
+https://flylib.com/books/en/1.274.1/cms_and_s_mime.html
+```
+
+> https://www.hostinger.com/tutorials/email/pop3-imap-smtp-protocols-explained-ports
+![](https://www.hostinger.com/tutorials/wp-content/uploads/sites/2/2017/01/how-email-works.jpg)
+
+
+
 #### BouncyCastle <sup>[baeldung.com](https://www.baeldung.com/java-bouncy-castle)</sup>
 
 BouncyCastle is a Java library that complements the default Java Cryptographic Extension (JCE).
