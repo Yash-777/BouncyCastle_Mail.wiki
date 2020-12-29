@@ -1,3 +1,23 @@
+#### Exceptions
+
+> [NoClassDefFoundError : stackoverflow](https://stackoverflow.com/a/62003539/5081877)
+```
+javax.servlet.ServletException: org.glassfish.jersey.server.ContainerException: 
+   java.lang.NoClassDefFoundError: org/bouncycastle/jce/provider/BouncyCastleProvider
+	org.glassfish.jersey.servlet.WebComponent.serviceImpl(WebComponent.java:432)
+```
+
+Bouncy Castle Provider » [1.46](https://mvnrepository.com/artifact/org.bouncycastle/bcprov-jdk16/1.46)
+```xml
+<dependency>
+    <groupId>org.bouncycastle</groupId>
+    <artifactId>bcprov-jdk16</artifactId>
+    <version>1.46</version>
+</dependency>
+```
+
+
+
 #### Links
  
 
