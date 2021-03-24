@@ -17,7 +17,6 @@ Bouncy Castle Provider » [1.46](https://mvnrepository.com/artifact/org.bouncyca
 ```
 
 
-
 #### Links
  
 
@@ -71,4 +70,16 @@ mc.addMailcap("multipart/signed;; x-java-content-handler=org.bouncycastle.mail.s
 
 ```java
 keystore = KeyStore.getInstance("PKCS12", "BC");
+```
+
+> Certificate [Wrong Pass]
+
+
+```
+C:\keys>keytool -list -v -keystore myx509.ks -storepass badPw
+keytool error (likely untranslated): java.io.IOException: Keystore was tampered with, or password was incorrect
+
+java.io.IOException: PKCS12 key store mac invalid - wrong password or corrupted file.
+at org.bouncycastle.jcajce.provider.keystore.pkcs12.PKCS12KeyStoreSpi.engineLoad(Unknown Source)
+at java.security.KeyStore.load(KeyStore.java:1445)
 ```
